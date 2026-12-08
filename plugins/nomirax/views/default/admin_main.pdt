@@ -1,0 +1,3 @@
+<?php
+// Tools > NomiraX (built in controllers/admin_main.php; every value in it is escaped there).
+echo $this->Html->ifSet($html);

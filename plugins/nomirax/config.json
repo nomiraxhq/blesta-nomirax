@@ -1,0 +1,11 @@
+{
+    "version": "0.1.0",
+    "name": "NomiraxPlugin.name",
+    "description": "NomiraxPlugin.description",
+    "authors": [
+        {
+            "name": "NomiraX",
+            "url": "https://nomirax.com"
+        }
+    ]
+}
