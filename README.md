@@ -1,3 +1,10 @@
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/nomirax-logo-white.png">
+    <img src=".github/nomirax-logo-dark.png" alt="NomiraX" height="44">
+  </picture>
+</p>
+
 # blesta-nomirax
 
 **NomiraX integration for Blesta.** Your customers keep opening and answering support tickets in your Blesta client area; your agents answer them from [NomiraX](https://nomirax.com).
